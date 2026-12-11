@@ -1,0 +1,23 @@
+﻿# Generated model artifacts and checkpoints
+*.gguf
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+checkpoint-*/
+checkpoints/
+outputs/
+wandb/
+# Credentials and local environment
+.env
+.env.*
+*.token
+huggingface_token*
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.cache/
