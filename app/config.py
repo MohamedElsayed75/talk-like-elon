@@ -1,7 +1,7 @@
 import os
 
-HF_REPO_ID = os.getenv("HF_REPO_ID", "<hf_username>/<repo_name>")
-GGUF_FILENAME = os.getenv("GGUF_FILENAME", "<model_name>.Q4_K_M.gguf")
+HF_REPO_ID = os.getenv("HF_REPO_ID", "BlueberryPan/talk-like-elon-GGUF")
+GGUF_FILENAME = os.getenv("GGUF_FILENAME", "talk-like-elon.Q4_K_M.gguf")
 SYSTEM_PROMPT = os.getenv(
     "SYSTEM_PROMPT",
     (
