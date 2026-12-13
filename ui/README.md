@@ -16,13 +16,13 @@ React + Vite frontend for the **Talk Like Elon** project, connecting to the Fast
    npm install
    ```
 
-2. Configure the backend URL (optional — defaults to `http://localhost:8000`):
+2. The Vite dev server proxies `/api` requests to FastAPI at `http://127.0.0.1:8000`, so no API URL configuration is needed when both services run in the same environment. To override it:
 
    ```bash
    cp .env.example .env
    ```
 
-   Edit `ui/.env` to set `VITE_API_BASE_URL` (for example `http://localhost:8000`), or change the fallback directly in `src/config.ts`.
+   Set `VITE_API_BASE_URL` to the backend base URL, or change the fallback in `src/config.ts`.
 
 3. Start the development server:
 

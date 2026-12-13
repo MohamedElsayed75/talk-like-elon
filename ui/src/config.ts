@@ -1,10 +1,11 @@
 /**
  * Single configurable API base URL setting.
- * Override via VITE_API_BASE_URL in ui/.env (defaults to local FastAPI server).
+ * Development uses Vite's same-origin /api proxy by default.
+ * Override via VITE_API_BASE_URL in ui/.env when the backend is elsewhere.
  */
 const rawBaseUrl =
   (import.meta.env.VITE_API_BASE_URL as string | undefined)?.trim() ||
-  'http://localhost:8000';
+  (import.meta.env.DEV ? '/api' : 'http://localhost:8000');
 
 export const API_BASE_URL = rawBaseUrl.replace(/\/+$/, '');
 
